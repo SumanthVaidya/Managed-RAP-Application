@@ -8,6 +8,7 @@ annotate entity ZCDS_view
 @UI.lineItem: [{ position: 10 }]
 @UI.identification: [{ position: 10 }]
 @EndUserText.label: 'ID'
+@UI.selectionField: [{ position: 10 }]
     Id;
 @UI.lineItem: [{ position: 10 }]
 @UI.identification: [{ position: 10 }]

@@ -10,6 +10,9 @@
 }
 define root view entity ZCDS_view as select from zdbtable
 {
+ @Consumption.valueHelpDefinition: [{ entity : { 
+                                                  name: 'ZCustomer_VH',
+                                                  element: 'Id' } }]
     key id as Id,
     first_name as FirstName,
     last_name as LastName,
