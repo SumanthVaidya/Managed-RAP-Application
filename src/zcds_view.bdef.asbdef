@@ -1,0 +1,25 @@
+managed implementation in class zbp_cds_view unique;
+strict ( 2 );
+
+define behavior for ZCDS_view alias cdsview
+persistent table zdbtable
+lock master
+authorization master ( instance )
+etag master Lastchangedat
+{
+  create ( authorization : global );
+  update;
+  delete;
+ // field ( readonly ) Id;
+
+  mapping for ZDBTABLE
+  {
+    FirstName = first_name;
+    LastName = last_name;
+    Age = age;
+    City = city;
+    Dob = dob;
+    Id = id;
+    Lastchangedat = lastchangedat;
+  }
+}
